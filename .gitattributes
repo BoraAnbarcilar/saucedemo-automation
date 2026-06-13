@@ -1,0 +1,9 @@
+# Satır sonlarını normalize et
+* text=auto
+
+# Windows scriptleri CRLF kalsın
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Maven wrapper Unix scripti her zaman LF olmalı
+mvnw text eol=lf
